@@ -141,7 +141,8 @@ mkdir -p ~/.config/nvim/lua/plugins
 cat > ~/.config/nvim/lua/plugins/omarchy-icons.lua <<'EOF'
 return {
   {
-    "bjarneo/aether.nvim",
+    "aether",
+    optional = true,
     opts = {
       on_highlights = function(hl, c)
         hl.MiniIconsRed = { fg = c.red }
